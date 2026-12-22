@@ -403,6 +403,7 @@ Curated for engineers, architects, founders, and creators who prioritize signal 
 
 - [Product Hunt](https://www.producthunt.com/)
 - [SaaSHub](https://www.saashub.com/)
+- [Tool Index](https://toolindex.net/)
 - [Hoverstat.es](https://www.hoverstat.es/)
 - [Evernote Design](https://www.evernote.design/)
 - [AlternativeTo](https://alternativeto.net/)
