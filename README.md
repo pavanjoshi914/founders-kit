@@ -996,6 +996,7 @@ Curated for engineers, architects, founders, and creators who prioritize signal 
 ### Social Media
 
 - [Buffer](https://buffer.com/)
+- [Sofia](https://www.sofia-post.com/en) - Draft and schedule social posts from photos sent through WhatsApp.
 - [BuzzSumo](https://buzzsumo.com/)
 - [Tubebuddy](https://www.tubebuddy.com/)
 - [QuickTwit](https://www.quicktwit.com/)
